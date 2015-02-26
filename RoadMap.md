@@ -8,8 +8,8 @@ _What is Commander supposed to do in the future ?_
 
 Also some more practical questions : 
 
-_Who is the main team going to be ?
+_Who is the main team going to be ?_
 
-What languages are we going to do choose ?
+_What languages are we going to do choose ?_
 
-What processes/structures are we going to use for the project ?_
+_What processes/structures are we going to use for the project ?_
