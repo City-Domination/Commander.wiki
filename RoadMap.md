@@ -7,6 +7,9 @@ We also have to decide **the perimeter** of the plateform :
 _What is Commander supposed to do in the future ?_
 
 Also some more practical questions : 
+
 _Who is the main team going to be ?
+
 What languages are we going to do choose ?
+
 What processes/structures are we going to use for the project ?_
